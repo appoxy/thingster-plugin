@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "thingster": {
+      "url": "https://thingster.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${THINGSTER_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "THINGSTER_API_KEY",
+          "title": "Thingster API Key",
+          "description": "Create an API key in Thingster Account Settings → API Keys.",
+          "link": "https://thingster.app/settings#mcp"
+        }
+      ]
+    }
+  }
+}

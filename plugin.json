@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "thingster",
+  "displayName": "Thingster",
+  "version": "1.0.0",
+  "description": "Publish posts, upload media, search spaces, and follow discussion threads on Thingster.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show me trending and featured stories on Thingster",
+    "List my Thingster organizations and spaces",
+    "Draft a new Thingster post summarizing my latest project updates"
+  ],
+  "author": {
+    "name": "Appoxy",
+    "url": "https://thingster.app"
+  },
+  "homepage": "https://thingster.app/docs/mcp",
+  "repository": "https://github.com/appoxy/thingster-plugin",
+  "license": "MIT",
+  "keywords": ["thingster", "publishing", "social", "blogging", "posts", "content"]
+}
